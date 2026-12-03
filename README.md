@@ -1,20 +1,26 @@
-<div align="center">
+<h1 align="center">delharriz</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=header&text=delharriz&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=45" width="100%" alt="header"/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=BD93F9&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub;Building+things+on+the+internet;Always+learning%2C+always+shipping" alt="Typing SVG"/>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub;Building+things+on+the+internet;Always+learning%2C+always+shipping" alt="Typing SVG"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Learning-bd93f9?style=flat-square" alt="Status"/>
+  <img src="https://img.shields.io/badge/Focus-Building%20%26%20Shipping-50fa7b?style=flat-square" alt="Focus"/>
+  <img src="https://komarev.com/ghpvc/?username=delharriz&style=flat-square&color=bd93f9&label=Views" alt="Profile views"/>
+</p>
 
-![Profile views](https://komarev.com/ghpvc/?username=delharriz&color=58a6ff&style=flat-square&label=Profile+views)
+<table align="center">
+  <tr>
+    <td><img src="https://github-readme-stats-fast.vercel.app/api?username=delharriz&show_icons=true&theme=dracula&hide_border=true&count_private=true" alt="GitHub stats" height="150"/></td>
+    <td><img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=delharriz&layout=compact&theme=dracula&hide_border=true" alt="Top languages" height="150"/></td>
+  </tr>
+</table>
 
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=delharriz&theme=dracula&hide_border=true" alt="GitHub streak" width="55%"/>
+</p>
 
-<div align="center">
-
-<img src="https://github-readme-stats-fast.vercel.app/api?username=delharriz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="140"/>
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=delharriz&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="140"/>
-
-<img src="https://streak-stats.demolab.com/?user=delharriz&theme=tokyonight&hide_border=true" alt="GitHub streak" width="55%"/>
-
-<img src="https://ghchart.rshah.org/58a6ff/delharriz" alt="Contribution chart" width="100%"/>
-
-</div>
+<p align="center">
+  <img src="https://ghchart.rshah.org/bd93f9/delharriz" alt="Contribution chart" width="100%"/>
+</p>
