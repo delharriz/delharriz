@@ -12,10 +12,21 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=delharriz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=delharriz&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="170"/>
+<img src="https://github-readme-stats-fast.vercel.app/api?username=delharriz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="170"/>
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=delharriz&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="170"/>
 
 <img src="https://streak-stats.demolab.com/?user=delharriz&theme=tokyonight&hide_border=true" alt="GitHub streak" width="70%"/>
+
+</div>
+
+## Profile Summary
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=delharriz&theme=tokyonight" alt="Profile details" width="100%"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=delharriz&theme=tokyonight" alt="Repos per language" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=delharriz&theme=tokyonight" alt="Most commit language" width="49%"/>
 
 </div>
 
@@ -23,7 +34,21 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=delharriz&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%"/>
+<img src="https://ghchart.rshah.org/58a6ff/delharriz" alt="Contribution chart" width="100%"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/delharriz/delharriz/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/delharriz/delharriz/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/delharriz/delharriz/output/github-contribution-grid-snake.svg" width="100%"/>
+</picture>
+
+</div>
+
+## Random Dev Quote
+
+<div align="center">
+
+<img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&layout=default" alt="Random dev quote"/>
 
 </div>
 
